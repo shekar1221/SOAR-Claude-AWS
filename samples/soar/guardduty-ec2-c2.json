@@ -1,0 +1,28 @@
+{
+  "version": "0",
+  "id": "example-guardduty-c2",
+  "detail-type": "GuardDuty Finding",
+  "source": "aws.guardduty",
+  "account": "111122223333",
+  "time": "2026-06-25T10:05:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "id": "guardduty-finding-c2-example",
+    "type": "Backdoor:EC2/C&CActivity.B!DNS",
+    "severity": 8,
+    "title": "EC2 instance is querying a domain name associated with command and control activity",
+    "description": "The listed EC2 instance is communicating with a domain associated with command and control infrastructure.",
+    "resource": {
+      "resourceType": "Instance",
+      "instanceDetails": {
+        "instanceId": "i-0123456789abcdef0",
+        "instanceType": "t3.large",
+        "networkInterfaces": [
+          {
+            "privateIpAddress": "10.42.10.25"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": "0",
+  "id": "example-securityhub-iam-key",
+  "detail-type": "Security Hub Findings - Imported",
+  "source": "aws.securityhub",
+  "account": "111122223333",
+  "time": "2026-06-25T10:00:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "findings": [
+      {
+        "Id": "arn:aws:securityhub:us-east-1:111122223333:subscription/aws/guardduty/finding/iam-key-compromise",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/guardduty",
+        "AwsAccountId": "111122223333",
+        "Region": "us-east-1",
+        "Title": "UnauthorizedAccess:IAMUser/InstanceCredentialExfiltration",
+        "Description": "API calls were made from an IP address not normally used by this IAM user.",
+        "Types": ["Software and Configuration Checks/AWS Security Best Practices"],
+        "Severity": {
+          "Label": "CRITICAL"
+        },
+        "Resources": [
+          {
+            "Type": "AwsIamAccessKey",
+            "Id": "AKIAEXAMPLEKEY"
+          }
+        ]
+      }
+    ]
+  }
+}

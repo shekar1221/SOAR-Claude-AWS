@@ -1,0 +1,19 @@
+{
+  "source": "custom.soar",
+  "detail-type": "Custom Security Finding",
+  "account": "111122223333",
+  "region": "us-east-1",
+  "detail": {
+    "incident_id": "custom-s3-public-example",
+    "title": "S3 Bucket Public Exposure",
+    "description": "A bucket policy allows public read access to customer export files.",
+    "severity": "HIGH",
+    "finding_type": "S3 Bucket Public",
+    "resources": [
+      {
+        "type": "AwsS3Bucket",
+        "id": "customer-exports-example"
+      }
+    ]
+  }
+}

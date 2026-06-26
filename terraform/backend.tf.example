@@ -1,0 +1,11 @@
+# Copy this file to backend.tf after creating the backend bucket and lock table.
+#
+# terraform {
+#   backend "s3" {
+#     bucket         = "your-terraform-state-bucket"
+#     key            = "soar-claude-aws/terraform.tfstate"
+#     region         = "us-east-1"
+#     dynamodb_table = "your-terraform-lock-table"
+#     encrypt        = true
+#   }
+# }
